@@ -1,8 +1,6 @@
-# TaSS: Task-Adaptive Semantic Space
+# Learning a Task-Adaptive Low-Dimensional Semantic Space for Improved Visual Classification
 
 Official repository for our **NeurIPS 2026 (Main Track)** paper:
-
-**Learning a Task-Adaptive Low-Dimensional Semantic Space for Improved Visual Classification**
 
 Nikalal Kaldera, Wanqing Li, Chris Bunn, and Philip O. Ogunbona  
 University of Wollongong, Australia
